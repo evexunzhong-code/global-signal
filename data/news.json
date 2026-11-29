@@ -1,18 +1,8 @@
 {
-  "updated_at": "2026-11-29T07:45:45.840692+00:00",
+  "updated_at": "2026-11-29T20:44:26.970501+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
-    {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-11-29T07:19:21+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
     {
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
@@ -94,13 +84,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "category": "科技产业",
-      "source": "BBC Technology",
-      "published": "2026-11-25T10:03:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-11-29T17:36:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+      "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+      "category": "地缘政治",
+      "source": "BBC Science",
+      "published": "2026-11-29T15:53:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -114,6 +114,16 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "category": "能源气候",
+      "source": "BBC World",
+      "published": "2026-11-29T02:00:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "category": "能源气候",
@@ -121,16 +131,6 @@
       "published": "2026-11-28T18:01:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-11-28T01:55:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
