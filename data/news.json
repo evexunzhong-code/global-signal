@@ -1,46 +1,76 @@
 {
-  "updated_at": "2026-12-01T02:47:01.696370+00:00",
+  "updated_at": "2026-12-02T11:00:35.784102+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
       "category": "科技产业",
       "source": "BBC Business",
-      "published": "2026-12-01T00:04:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T10:56:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "title": "Could hackers take control of your car?",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
       "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-11-30T15:42:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "source": "BBC Business",
+      "published": "2026-12-02T00:49:42+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "category": "科技产业",
-      "source": "BBC World",
-      "published": "2026-11-30T10:17:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "title": "Tech Life",
+      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
       "category": "科技产业",
       "source": "BBC Technology",
-      "published": "2026-11-28T16:01:09+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
+      "published": "2026-12-01T20:30:00+00:00",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "category": "科技产业",
+      "source": "BBC Technology",
+      "published": "2026-12-01T19:35:47+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-01T17:47:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-01T16:46:54+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "category": "科技产业",
+      "source": "BBC World",
+      "published": "2026-12-01T10:22:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -54,43 +84,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "category": "科技产业",
-      "source": "BBC Technology",
-      "published": "2026-11-28T11:35:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Will new energy fixes cost more in January?",
-      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-      "category": "能源气候",
+      "title": "How community supermarkets are a vital 'stop gap'",
+      "summary": "The county could get more community supermarkets to help people navigate the cost of living.",
+      "category": "经济金融",
       "source": "BBC Business",
-      "published": "2026-11-27T16:05:32+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "published": "2026-12-02T10:17:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "US issues rare warning over risks of doing business in China",
-      "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-      "category": "地缘政治",
+      "title": "Christmas toy exchange cancelled over venue woes",
+      "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
+      "category": "经济金融",
       "source": "BBC Business",
-      "published": "2026-12-01T01:55:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-01T00:40:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "published": "2026-12-02T06:14:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -114,23 +124,13 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
-      "category": "经济金融",
-      "source": "BBC World",
-      "published": "2026-11-30T12:45:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-      "category": "经济金融",
+      "title": "Should I fix my energy bill? Four things to consider as prices soar",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "category": "能源气候",
       "source": "BBC Business",
-      "published": "2026-11-30T06:07:45+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "published": "2026-11-30T10:13:20+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
