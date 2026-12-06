@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-12-05T20:44:26.106675+00:00",
+  "updated_at": "2026-12-06T07:54:27.249864+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-06T07:26:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
       "category": "地缘政治",
       "source": "BBC Technology",
-      "published": "2026-12-03T17:33:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "published": "2026-12-05T20:56:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -54,16 +64,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Reform deputy calls for transparency after zoo award",
-      "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
-      "category": "地缘政治",
-      "source": "BBC Science",
-      "published": "2026-12-04T17:37:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "category": "科技产业",
@@ -71,6 +71,26 @@
       "published": "2026-12-04T12:41:08+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-06T00:57:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "category": "能源气候",
+      "source": "BBC Business",
+      "published": "2026-12-06T00:04:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,16 +114,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-04T12:17:21+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
       "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
       "category": "能源气候",
@@ -121,16 +131,6 @@
       "published": "2026-12-04T01:41:18+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Meet the people working to save NI's coastline from climate change",
-      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-12-03T11:26:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
