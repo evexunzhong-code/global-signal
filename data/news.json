@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-06T20:45:35.703816+00:00",
+  "updated_at": "2026-12-07T08:40:51.741882+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
+    {
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-07T08:36:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-07T07:41:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-06T22:51:59+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
     {
       "title": "Gambian president wins third term in tight election",
       "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
@@ -14,32 +44,12 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "category": "地缘政治",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-06T14:08:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "category": "地缘政治",
-      "source": "BBC Technology",
-      "published": "2026-12-05T20:56:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "category": "地缘政治",
-      "source": "BBC Business",
-      "published": "2026-12-05T10:59:40+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T00:28:18+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
@@ -64,13 +74,13 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-04T12:41:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "category": "经济金融",
+      "source": "BBC World",
+      "published": "2026-12-07T04:25:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -100,16 +110,6 @@
       "source": "BBC Business",
       "published": "2026-12-04T14:59:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Wall Street to launch all-night share trading",
-      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-04T13:26:00+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
