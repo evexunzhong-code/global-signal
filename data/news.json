@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-08T23:39:23.183827+00:00",
+  "updated_at": "2026-12-09T11:46:01.637956+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "category": "科技产业",
+      "source": "BBC World",
+      "published": "2026-12-09T09:49:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
     {
       "title": "Tech Life",
       "summary": "AI is helping to provide essential government services to the people of Ukraine.",
@@ -21,6 +31,16 @@
       "published": "2026-12-08T17:47:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-08T16:34:44+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -74,23 +94,33 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-06T22:51:59+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T11:01:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "category": "地缘政治",
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-09T06:38:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "category": "经济金融",
       "source": "BBC Technology",
-      "published": "2026-12-05T20:56:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "published": "2026-12-09T06:25:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -101,36 +131,6 @@
       "published": "2026-12-08T23:10:52+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "category": "科技产业",
-      "source": "BBC World",
-      "published": "2026-12-08T18:58:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-08T12:40:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "What does Bezos investment mean for Liverpool?",
-      "summary": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-07T14:06:15+00:00",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
