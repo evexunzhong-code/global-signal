@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:46:01.637956+00:00",
+  "updated_at": "2026-12-10T03:25:01.922994+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -8,9 +8,29 @@
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-09T09:49:37+00:00",
+      "published": "2026-12-09T13:08:04+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-09T20:30:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-09T19:12:42+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -31,16 +51,6 @@
       "published": "2026-12-08T17:47:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-08T16:34:44+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -74,63 +84,53 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "category": "地缘政治",
       "source": "BBC Business",
-      "published": "2026-12-07T10:47:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "category": "地缘政治",
-      "source": "BBC Business",
-      "published": "2026-12-07T09:09:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T02:58:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
       "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-09T11:01:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "source": "BBC Science",
+      "published": "2026-12-10T00:31:09+00:00",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "'Oil costs are so high I boil a kettle to wash up'",
-      "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "category": "能源气候",
+      "source": "BBC Science",
+      "published": "2026-12-10T00:27:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
       "category": "经济金融",
       "source": "BBC Business",
-      "published": "2026-12-09T06:38:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "published": "2026-12-09T21:05:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "category": "经济金融",
-      "source": "BBC Technology",
-      "published": "2026-12-09T06:25:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
       "category": "科技产业",
-      "source": "BBC World",
-      "published": "2026-12-08T23:10:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "source": "BBC Business",
+      "published": "2026-12-09T19:19:54+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
