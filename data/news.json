@@ -1,26 +1,46 @@
 {
-  "updated_at": "2026-12-11T06:00:01.616144+00:00",
+  "updated_at": "2026-12-12T05:58:58.342390+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-12T03:54:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
       "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-09T13:08:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-11T16:21:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "category": "地缘政治",
-      "source": "BBC Technology",
-      "published": "2026-12-11T05:24:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-11T11:40:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "category": "科技产业",
+      "source": "BBC Business",
+      "published": "2026-12-11T11:15:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -34,36 +54,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-11T04:22:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "category": "科技产业",
-      "source": "BBC World",
-      "published": "2026-12-11T03:11:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-11T02:42:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
       "category": "地缘政治",
@@ -71,6 +61,16 @@
       "published": "2026-12-10T23:43:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "signal": "制裁措施的变化可能影响跨境交易与外交谈判。后续关注具体限制清单、执行日期和相关国家反应。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-10T22:12:55+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,23 +94,33 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands without jobs.",
+      "title": "We are championing 'overlooked' independent businesses",
+      "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
       "category": "经济金融",
-      "source": "BBC World",
-      "published": "2026-12-11T04:57:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-11T12:29:12+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Gatwick Airport announces £7bn investment",
-      "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "title": "UK economy stalls in October but overall growth robust",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
       "category": "经济金融",
       "source": "BBC Business",
-      "published": "2026-12-10T14:54:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T10:07:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "category": "能源气候",
+      "source": "BBC World",
+      "published": "2026-12-11T06:03:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -120,16 +130,6 @@
       "source": "BBC Science",
       "published": "2026-12-10T11:22:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "category": "能源气候",
-      "source": "BBC World",
-      "published": "2026-12-10T00:27:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
