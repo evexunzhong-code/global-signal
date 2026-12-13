@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-12-12T05:58:58.342390+00:00",
+  "updated_at": "2026-12-13T04:44:44.050779+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
       "title": "Senate passes funding bill to avert US government shutdown",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-12T03:54:14+00:00",
+      "published": "2026-12-12T18:35:31+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-12T13:56:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -21,16 +31,6 @@
       "published": "2026-12-11T16:21:44+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-11T11:40:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -47,20 +47,10 @@
       "title": "Who is Time Person of The Year Dario Amodei?",
       "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
       "category": "科技产业",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-11T04:44:15+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-10T23:43:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "signal": "制裁措施的变化可能影响跨境交易与外交谈判。后续关注具体限制清单、执行日期和相关国家反应。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -84,43 +74,43 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Wales drops green power target as part of new energy strategy",
-      "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-12-08T15:38:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "We are championing 'overlooked' independent businesses",
-      "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-11T12:29:12+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "UK economy stalls in October but overall growth robust",
-      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-11T10:07:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "category": "能源气候",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-11T06:03:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
+      "published": "2026-12-13T00:13:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "category": "经济金融",
+      "source": "BBC World",
+      "published": "2026-12-12T22:59:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-12T19:03:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Food bank fears closure could lead to shoplifting",
+      "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-12T09:07:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -130,6 +120,16 @@
       "source": "BBC Science",
       "published": "2026-12-10T11:22:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "category": "能源气候",
+      "source": "BBC Science",
+      "published": "2026-12-10T00:27:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
