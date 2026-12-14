@@ -1,16 +1,56 @@
 {
-  "updated_at": "2026-12-13T04:44:44.050779+00:00",
+  "updated_at": "2026-12-14T03:53:29.043145+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "category": "能源气候",
+      "source": "BBC Business",
+      "published": "2026-12-14T03:42:45+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-12T18:35:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T01:18:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-13T18:45:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-13T06:01:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "category": "经济金融",
+      "source": "BBC World",
+      "published": "2026-12-13T03:36:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -64,23 +104,13 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "title": "Should India's bank customers be worried about their money?",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
       "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-09T19:12:42+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-13T00:13:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "published": "2026-12-13T23:34:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,42 +124,12 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-12T19:03:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Food bank fears closure could lead to shoplifting",
-      "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-12T09:07:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
       "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
       "category": "能源气候",
       "source": "BBC Science",
       "published": "2026-12-10T11:22:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-12-10T00:27:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
