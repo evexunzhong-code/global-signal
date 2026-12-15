@@ -1,36 +1,46 @@
 {
-  "updated_at": "2026-12-14T03:53:29.043145+00:00",
+  "updated_at": "2026-12-15T10:11:44.464501+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-14T18:06:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
     {
       "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
       "category": "能源气候",
       "source": "BBC Business",
-      "published": "2026-12-14T03:42:45+00:00",
+      "published": "2026-12-14T12:31:22+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
       "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-14T01:18:38+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T08:08:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "category": "地缘政治",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "category": "经济金融",
       "source": "BBC World",
-      "published": "2026-12-13T18:45:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "published": "2026-12-15T04:05:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -41,26 +51,6 @@
       "published": "2026-12-13T06:01:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "category": "经济金融",
-      "source": "BBC World",
-      "published": "2026-12-13T03:36:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-12T13:56:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -84,53 +74,63 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-11T04:44:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "category": "地缘政治",
+      "source": "BBC Technology",
+      "published": "2026-12-15T10:02:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "category": "科技产业",
+      "source": "BBC Technology",
+      "published": "2026-12-15T10:00:20+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "UK electric vehicle sales target to be cut by government",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-15T09:31:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-15T08:44:20+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-10T22:12:55+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "published": "2026-12-15T07:53:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
       "category": "经济金融",
       "source": "BBC World",
-      "published": "2026-12-13T23:34:11+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T07:42:28+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "category": "经济金融",
-      "source": "BBC World",
-      "published": "2026-12-12T22:59:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-12-10T11:22:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
