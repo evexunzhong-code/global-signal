@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-16T21:17:03.295075+00:00",
+  "updated_at": "2026-12-17T06:15:19.743074+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "category": "能源气候",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "category": "科技产业",
       "source": "BBC Business",
-      "published": "2026-12-14T12:31:22+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "published": "2026-12-17T03:28:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -34,16 +34,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-16T07:38:40+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "signal": "制裁措施的变化可能影响跨境交易与外交谈判。后续关注具体限制清单、执行日期和相关国家反应。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
       "category": "科技产业",
@@ -54,23 +44,13 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "category": "经济金融",
+      "title": "'The moment I realised I couldn't feed my family'",
+      "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+      "category": "地缘政治",
       "source": "BBC Business",
-      "published": "2026-12-15T04:05:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "category": "科技产业",
-      "source": "BBC Technology",
-      "published": "2026-12-16T21:15:58+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "published": "2026-12-17T06:09:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -78,19 +58,19 @@
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-16T20:46:34+00:00",
+      "published": "2026-12-17T04:43:02+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-16T19:26:16+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "source": "BBC Business",
+      "published": "2026-12-17T02:23:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -98,18 +78,48 @@
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "category": "科技产业",
       "source": "BBC Business",
-      "published": "2026-12-16T19:05:16+00:00",
+      "published": "2026-12-17T01:19:32+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
       "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-16T16:54:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published": "2026-12-17T00:51:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "category": "科技产业",
+      "source": "BBC Business",
+      "published": "2026-12-17T00:18:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-17T00:07:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-16T22:31:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
@@ -121,16 +131,6 @@
       "published": "2026-12-16T16:10:04+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-16T16:02:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
