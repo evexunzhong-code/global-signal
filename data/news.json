@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:58:38.332563+00:00",
+  "updated_at": "2026-12-18T05:41:01.201587+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -7,7 +7,7 @@
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "category": "经济金融",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-17T06:22:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
@@ -24,13 +24,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "category": "地缘政治",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "category": "科技产业",
+      "source": "BBC Technology",
+      "published": "2026-12-18T03:17:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-17T15:55:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "published": "2026-12-18T00:32:48+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -57,10 +67,50 @@
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
       "category": "科技产业",
-      "source": "BBC Technology",
+      "source": "BBC Science",
       "published": "2026-12-16T06:21:05+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-18T00:17:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "category": "科技产业",
+      "source": "BBC World",
+      "published": "2026-12-17T23:22:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "category": "地缘政治",
+      "source": "BBC Science",
+      "published": "2026-12-17T22:52:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-17T22:13:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -71,56 +121,6 @@
       "published": "2026-12-17T16:38:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-17T16:30:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-17T15:34:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-17T14:55:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-17T13:52:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-17T01:19:32+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
