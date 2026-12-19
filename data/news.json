@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:30:28.051383+00:00",
+  "updated_at": "2026-12-19T17:13:10.847066+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -94,16 +94,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Woman struggles to raise cash to keep elderly warm",
-      "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
-      "category": "地缘政治",
-      "source": "BBC Business",
-      "published": "2026-12-18T13:17:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Eight people die as floods hit Tanzania's main city",
       "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
       "category": "地缘政治",
@@ -114,13 +104,13 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Heath's restoration to 'cut fire and flood risk'",
-      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-      "category": "能源气候",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "category": "地缘政治",
       "source": "BBC Science",
-      "published": "2026-12-18T06:15:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
+      "published": "2026-12-18T06:03:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -131,6 +121,16 @@
       "published": "2026-12-17T16:38:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Galaxy discovery casts light on how stars form",
+      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "category": "能源气候",
+      "source": "BBC Science",
+      "published": "2026-12-16T16:10:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
