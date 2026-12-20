@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:24:50.631521+00:00",
+  "updated_at": "2026-12-20T17:26:09.247851+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -24,23 +24,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-20T00:05:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T16:23:27+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Gas bills to rise by £237 a year from January",
-      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-      "category": "能源气候",
-      "source": "BBC Business",
-      "published": "2026-12-18T21:26:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-      "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-20T11:14:22+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -74,43 +74,53 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-20T15:29:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-20T13:11:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "The food banks relieving Christmas anxiety",
+      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-20T06:47:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
       "category": "科技产业",
-      "source": "BBC Science",
-      "published": "2026-12-16T06:21:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "source": "BBC World",
+      "published": "2026-12-20T05:26:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "category": "地缘政治",
-      "source": "BBC Technology",
+      "source": "BBC Business",
       "published": "2026-12-20T00:40:33+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "category": "科技产业",
-      "source": "BBC World",
-      "published": "2026-12-19T23:05:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "category": "地缘政治",
-      "source": "BBC Science",
-      "published": "2026-12-18T12:34:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -121,16 +131,6 @@
       "published": "2026-12-17T16:38:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Galaxy discovery casts light on how stars form",
-      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-      "category": "能源气候",
-      "source": "BBC Science",
-      "published": "2026-12-16T16:10:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
