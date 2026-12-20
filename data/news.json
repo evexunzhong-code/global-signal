@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:13:10.847066+00:00",
+  "updated_at": "2026-12-20T05:24:50.631521+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -21,6 +21,16 @@
       "published": "2026-12-17T03:28:01+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-20T00:05:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -74,23 +84,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Tech Now",
-      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "category": "科技产业",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "category": "地缘政治",
       "source": "BBC Technology",
-      "published": "2026-12-19T01:00:00+00:00",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
+      "published": "2026-12-20T00:40:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "category": "地缘政治",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-18T19:57:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "signal": "选举进展可能改变政策方向及政治联盟。后续关注正式结果、组阁安排与关键政策承诺。",
+      "published": "2026-12-19T23:05:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -101,16 +111,6 @@
       "published": "2026-12-18T12:34:50+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "category": "地缘政治",
-      "source": "BBC Science",
-      "published": "2026-12-18T06:03:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
