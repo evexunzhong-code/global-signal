@@ -1,13 +1,43 @@
 {
-  "updated_at": "2026-12-22T19:30:16.915673+00:00",
+  "updated_at": "2026-12-23T06:20:16.445925+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
     {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-23T06:15:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-23T01:18:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Tech Life",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "category": "科技产业",
+      "source": "BBC Technology",
+      "published": "2026-12-22T22:30:00+00:00",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
       "title": "China and EU criticise US move to restrict AI chip exports",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "category": "科技产业",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-22T14:38:28+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
@@ -54,33 +84,33 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-20T16:23:27+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "title": "Cost of living squeeze hitting foodbank donations",
+      "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-23T06:09:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-22T18:05:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-23T00:01:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "signal": "货币政策或通胀变化可能影响融资成本与汇率预期。后续关注官方数据及央行会议。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-22T17:11:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "category": "能源气候",
+      "source": "BBC Business",
+      "published": "2026-12-22T21:37:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,16 +124,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-22T14:07:48+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "category": "能源气候",
@@ -111,26 +131,6 @@
       "published": "2026-12-22T12:25:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "category": "经济金融",
-      "source": "BBC World",
-      "published": "2026-12-22T11:56:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "The food banks relieving Christmas anxiety",
-      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-20T06:47:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
