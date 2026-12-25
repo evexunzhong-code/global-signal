@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:01:25.615042+00:00",
+  "updated_at": "2026-12-25T06:37:00.274323+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -74,23 +74,23 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-24T18:08:52+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T01:21:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-24T16:58:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "published": "2026-12-24T22:55:49+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
