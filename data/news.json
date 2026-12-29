@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:29:23.547186+00:00",
+  "updated_at": "2026-12-29T20:14:15.672124+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -15,10 +15,10 @@
     },
     {
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-29T05:11:42+00:00",
+      "published": "2026-12-29T11:22:35+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
@@ -58,19 +58,39 @@
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-29T05:18:53+00:00",
+      "published": "2026-12-29T19:26:38+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "category": "地缘政治",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "category": "科技产业",
       "source": "BBC World",
-      "published": "2026-12-29T02:49:28+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "published": "2026-12-29T17:54:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "category": "经济金融",
+      "source": "BBC Business",
+      "published": "2026-12-29T16:18:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Wildlife shelter to honour farmer",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "category": "经济金融",
+      "source": "BBC Science",
+      "published": "2026-12-29T08:11:52+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,16 +114,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-      "category": "科技产业",
-      "source": "BBC Technology",
-      "published": "2026-12-28T00:20:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "New Manx scheme could pay landowners to help nature",
       "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
       "category": "经济金融",
@@ -121,16 +131,6 @@
       "published": "2026-12-27T07:08:19+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
       "signal": "环境政策与实际变化可能影响减排进程和产业预期。后续关注官方统计及政策落实。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-      "category": "经济金融",
-      "source": "BBC Business",
-      "published": "2026-12-26T16:45:35+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
