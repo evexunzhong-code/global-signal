@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:46:25.823154+00:00",
+  "updated_at": "2026-12-31T06:57:40.744641+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -44,23 +44,53 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2026-12-31T05:26:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "category": "经济金融",
       "source": "BBC World",
-      "published": "2026-12-30T18:33:47+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T01:52:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2026-12-31T00:07:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "category": "地缘政治",
+      "source": "BBC Science",
+      "published": "2026-12-30T21:31:57+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "category": "能源气候",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "category": "地缘政治",
       "source": "BBC World",
-      "published": "2026-12-30T18:09:22+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
+      "published": "2026-12-30T19:59:03+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -94,42 +124,12 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-30T07:09:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-30T06:10:02+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Discount retailer Poundstretcher on brink of administration",
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "category": "经济金融",
       "source": "BBC Business",
       "published": "2026-12-29T16:18:28+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Wildlife shelter to honour farmer",
-      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-      "category": "经济金融",
-      "source": "BBC Science",
-      "published": "2026-12-29T08:11:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
