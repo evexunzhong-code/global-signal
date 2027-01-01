@@ -1,8 +1,18 @@
 {
-  "updated_at": "2027-01-01T07:22:15.474663+00:00",
+  "updated_at": "2027-01-01T20:11:27.297268+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "category": "能源气候",
+      "source": "BBC Business",
+      "published": "2027-01-01T10:43:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
@@ -11,16 +21,6 @@
       "published": "2027-01-01T04:10:27+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "signal": "贸易限制可能改变企业采购成本与供应链配置。后续关注关税生效范围、豁免情况及贸易伙伴回应。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-31T21:46:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -64,42 +64,32 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "category": "科技产业",
-      "source": "BBC Business",
-      "published": "2026-12-28T08:29:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2027-01-01T20:09:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Could you be entitled to a £100 energy payment?",
-      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
-      "category": "能源气候",
-      "source": "BBC Business",
-      "published": "2027-01-01T06:18:08+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
       "category": "能源气候",
       "source": "BBC World",
-      "published": "2027-01-01T02:52:11+00:00",
+      "published": "2027-01-01T16:37:30+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "summary": "Here is what you need to know about the payment that millions will receive from January.",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
       "category": "能源气候",
       "source": "BBC Business",
-      "published": "2027-01-01T01:36:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T09:15:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
@@ -131,6 +121,16 @@
       "published": "2026-12-30T15:32:19+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "signal": "这类进展可能改变技术竞争和相关企业的投资预期。后续关注产品落地、监管及投资决策。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Tech Life",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "category": "科技产业",
+      "source": "BBC Technology",
+      "published": "2026-12-29T20:30:00+00:00",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "signal": "可能影响技术竞争、产业布局及监管方向。可关注企业投资和政策落地情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     }
   ]
