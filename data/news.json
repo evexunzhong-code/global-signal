@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:52:36.790749+00:00",
+  "updated_at": "2027-01-02T18:37:25.711061+00:00",
   "demo": false,
   "note": "永久免费模式：原文标题和摘要为英语；中文信号是关键词规则生成的观察，请核对报道原文。",
   "stories": [
@@ -10,6 +10,16 @@
       "source": "BBC World",
       "published": "2027-01-02T03:28:53+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "category": "地缘政治",
+      "source": "BBC World",
+      "published": "2027-01-02T17:56:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
       "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
@@ -34,26 +44,6 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-31T12:33:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "category": "地缘政治",
-      "source": "BBC World",
-      "published": "2026-12-30T16:12:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "signal": "军事或停火进展可能影响地区安全与外交安排。后续关注各方正式声明及实际执行情况。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "category": "科技产业",
@@ -64,13 +54,33 @@
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
       "category": "地缘政治",
       "source": "BBC World",
-      "published": "2027-01-02T02:33:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T17:48:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "signal": "可能改变相关国家的政策预期和谈判空间。可持续关注官方表态和政策实施。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Middle East conflict likely to renew pressure on energy prices",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "category": "地缘政治",
+      "source": "BBC Business",
+      "published": "2027-01-02T17:40:10+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
+      "signal_type": "免费规则分析 · 需人工核实"
+    },
+    {
+      "title": "Surge in heating oil prices after strikes on Iran",
+      "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+      "category": "能源气候",
+      "source": "BBC Business",
+      "published": "2027-01-02T14:39:18+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+      "signal": "能源供需变化可能影响生产成本与通胀。后续关注价格、产量和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
     {
@@ -80,16 +90,6 @@
       "source": "BBC Business",
       "published": "2027-01-01T09:15:44+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
-      "signal_type": "免费规则分析 · 需人工核实"
-    },
-    {
-      "title": "Could you be entitled to a £100 energy payment?",
-      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
-      "category": "能源气候",
-      "source": "BBC Business",
-      "published": "2027-01-01T06:18:08+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响能源供需、成本或转型节奏。可关注价格变化和政策执行。",
       "signal_type": "免费规则分析 · 需人工核实"
     },
@@ -107,7 +107,7 @@
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "category": "经济金融",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-31T01:52:39+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "signal": "可能影响市场预期、企业成本或国际资本流向。可关注后续经济数据与政策变化。",
